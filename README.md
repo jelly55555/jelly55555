@@ -1,28 +1,37 @@
-# Hi, I'm Zimo Dong 👋
+# 董子墨 · Zimo Dong
 
-**Computer Science & Technology undergraduate | Southwest University (Class of 2028)**
+西南大学计算机科学与技术专业本科生，2028 届。关注产品需求分析、企业数字化、软件测试与系统集成。
 
-I enjoy turning technical ideas into practical systems, from route-planning and autonomous-driving simulation to computer vision and product design. I'm interested in internship opportunities in system integration, simulation and testing, AI applications, and enterprise digitalization.
+我喜欢从一个具体问题开始做项目。比如，学生提交了任务，老师还没验收，班级完成率该不该变？我把这类问题写成业务规则，再用测试用例验证页面、统计和导出结果是否一致。
 
-西南大学计算机科学与技术专业本科在读（2028届），关注智能系统、AI应用与企业数字化，将算法与工程实践结合，也乐于进行产品规划和团队协作。
+*Computer Science undergraduate at Southwest University, class of 2028. I work on product requirements, software testing and simulation.*
 
-## Selected projects / 项目作品
+## 项目作品
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| [MoonStack](https://github.com/jelly55555/MoonStack) | 月面视频增强、传统选帧与 CNN 对比、控制变量实验 | Public project plan; in progress |
-| [Student Check-in Product Portfolio](https://github.com/jelly55555/Student-Checkin-Product-Portfolio) | 产品经理（甲方），6项需求变更、78项验收用例、4项缺陷闭环 | Public product case study |
-| [Chongqing Rail Transit](https://github.com/jelly55555/Chongqing-Rail-Transit) | C 数据结构、图搜索、JavaScript 交互式线网及路径规划 | Public course project |
-| Mini AV Sim | 三人课程项目，负责无人车路径规划与仿真，涉及 ROS 2、AWSIM、场景验证 | Collaborative portfolio; repository private |
+### [学生学习任务打卡系统](https://github.com/jelly55555/Student-Checkin-Product-Portfolio)　产品设计与验收
 
-## Technical interests / 技术能力
+作为甲方产品经理，我与开发组把“完成”拆成未提交、待验收、已通过和未通过四种状态，明确了批量验收和撤销如何影响统计。共确认 **6 项需求变更**，设计并执行 **78 项验收用例**，跟踪 4 个缺陷直至回归通过。
 
-- **Programming:** C/C++, Python, JavaScript
-- **Systems:** Linux / Ubuntu, ROS 2, Git
-- **Algorithms:** Data structures, graph search, path planning
-- **AI & vision:** OpenCV, NumPy, PyTorch fundamentals
-- **Product & engineering:** Requirements analysis, system design, testing, documentation, collaboration
+仓库中可以查看状态图、完成率计算示例、变更清单和课程验收记录。
 
-## About this portfolio
+### [重庆轨道交通路径规划](https://github.com/jelly55555/Chongqing-Rail-Transit)　独立开发
 
-The repositories document university coursework and personal learning. Collaborative outcomes are identified as team results; work in progress is labeled accordingly. Project documentation focuses on verifiable implementations, experiment records, and reproducibility.
+用 C 实现图搜索相关数据结构，用 JavaScript 和 Canvas 制作独立运行的路线查询网页。示意线网覆盖 **14 条线路、275 个站点**，支持按时间、换乘和站数规划路线。
+
+试试从沙坪坝到碧津，比较三种策略为什么会给出不同的换乘方案。
+
+### Mini AV Sim　路径规划与仿真
+
+在三人课程团队中负责无人车路径规划与仿真，参与 A* 路径规划、Pure Pursuit 轨迹跟踪和 ROS 2 / AWSIM 联调。团队在二维场景中通过 **10 项回归测试**，覆盖停车、让行和变道等行为。协作仓库保持私有。
+
+### [MoonStack 月面图像增强](https://github.com/jelly55555/MoonStack)　实验设计中
+
+计划比较传统清晰度评分与轻量 CNN 选帧，考察配准、保留帧数、堆栈方式和锐化强度如何影响月面细节。仓库目前公开五组对照实验的设计与记录模板。
+
+## 常用方法与工具
+
+| 方向 | 方法与工具 |
+| --- | --- |
+| 产品与测试 | 业务流程、需求变更、验收用例、缺陷回归、Visio、XMind |
+| 开发与仿真 | C / C++、Python、JavaScript、Git、Linux、ROS 2、RViz |
+| 计算机视觉 | 学习使用 NumPy、OpenCV 和 PyTorch |
