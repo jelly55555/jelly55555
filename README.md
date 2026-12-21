@@ -10,10 +10,10 @@ I enjoy turning technical ideas into practical systems, from route-planning and 
 
 | Project | Focus | Status |
 | --- | --- | --- |
+| [MoonStack](https://github.com/jelly55555/MoonStack) | 月面视频增强、传统选帧与 CNN 对比、控制变量实验 | Public project plan; in progress |
+| [Student Check-in Product Portfolio](https://github.com/jelly55555/Student-Checkin-Product-Portfolio) | 产品经理（甲方），6项需求变更、78项验收用例、4项缺陷闭环 | Public product case study |
 | [Chongqing Rail Transit](https://github.com/jelly55555/Chongqing-Rail-Transit) | C 数据结构、图搜索、JavaScript 交互式线网及路径规划 | Public course project |
 | Mini AV Sim | 三人课程项目，负责无人车路径规划与仿真，涉及 ROS 2、AWSIM、场景验证 | Collaborative portfolio; repository private |
-| MoonStack | 月面视频图像增强流程、传统选帧与 CNN 选帧对比 | Course project in progress |
-| Campus Check-in System | 软件工程课程项目产品经理，需求分析与团队协作 | Course project |
 
 ## Technical interests / 技术能力
 
